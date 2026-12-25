@@ -1,0 +1,30 @@
+{
+  "name": "Qahr Admin",
+  "identifier": "com.qahr.qahrAdminMobile.source",
+  "apps": [
+    {
+      "name": "إدارة قهر",
+      "bundleIdentifier": "com.qahr.qahrAdminMobile",
+      "developerName": "Qahr",
+      "localizedDescription": "إدارة السيرفر",
+      "versions": [
+        {
+          "version": "0.5.1",
+          "buildVersion": "6",
+          "date": "2026-12-25",
+          "localizedDescription": "إعطاء العنصر: أدنى وأقصى حسب مساحة الحقيبة. الدخول محفوظ لحد تسجيل الخروج. التطبيق بيقولك لما تنزل نسخة جديدة.",
+          "size": 20335762,
+          "sha256": "d7e3ebfd32672cd07c596396de661bf84fa4666023241ec4563343f3142b617c",
+          "downloadURL": "https://github.com/daanyp101/qahr-admin-updates/releases/download/v0.5.1/QahrAdmin.ipa",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/daanyp101/qahr-admin-updates/main/icon.png",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}
