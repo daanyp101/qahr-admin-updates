@@ -1,9 +1,9 @@
 {
-  "version": "0.5.1",
-  "buildVersion": "6",
+  "version": "0.6.0",
+  "buildVersion": "7",
   "date": "2026-12-25",
-  "localizedDescription": "التطبيق بقى يحدّث نفسه. إعطاء العنصر: أدنى وأقصى حسب مساحة الحقيبة. الدخول محفوظ لحد تسجيل الخروج.",
-  "size": 39983016,
-  "sha256": "8ba74e0492528ad54b5b8bb2d6b8a71d6b97081016214e4e05df4f5c2496d33d",
-  "downloadURL": "https://github.com/daanyp101/qahr-admin-updates/releases/download/v0.5.1/QahrAdmin.apk"
+  "localizedDescription": "الشفرات بقت اختيارات بالأسماء بدل الأرقام. شكل جديد للقوايم. التشييك على التحديث كل ما التطبيق يتفتح.",
+  "size": 40101895,
+  "sha256": "c8347c8c9f66b69a83d2eb43e95315cc69307847fd2fa0d58d3269575b0d4a38",
+  "downloadURL": "https://github.com/daanyp101/qahr-admin-updates/releases/download/v0.6.0/QahrAdmin.apk"
 }
