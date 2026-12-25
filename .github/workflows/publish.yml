@@ -1,0 +1,61 @@
+# Upload an APK to a new release: this makes android.json from it, and every phone finds the update.
+# Version and build number come from the APK itself, so the tag and the file name do not matter.
+name: Publish the APK
+on:
+  release:
+    types: [published, edited]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: publish
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      TAG: ${{ github.event.release.tag_name }}
+      # The key of the installed apps. Android refuses an update that is signed with another one.
+      SIGNER: 497c6aabe73f714c515b8e476d6fad6c78f4be9dba0bb9808163841fdab95d81
+    steps:
+      - shell: bash
+        run: |
+          set -euo pipefail
+          [ -n "$TAG" ] || TAG=$(gh release view --json tagName -q .tagName)
+          mkdir apk && gh release download "$TAG" -p '*.apk' -D apk || true
+          files=(apk/*.apk)
+          [ -e "${files[0]}" ] || { echo "::notice::No APK in this release"; exit 0; }
+          [ ${#files[@]} -eq 1 ] || { echo "::error::More than one APK in this release"; exit 1; }
+          apk=${files[0]}
+          tools=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
+          info=$("$tools/aapt2" dump badging "$apk")
+          name=$(sed -nE "s/^package: name='([^']+)'.*/\1/p" <<<"$info")
+          build=$(sed -nE "s/^package:.* versionCode='([0-9]+)'.*/\1/p" <<<"$info")
+          version=$(sed -nE "s/^package:.* versionName='([^']+)'.*/\1/p" <<<"$info")
+          [ "$name" = com.qahr.qahr_admin_mobile ] || { echo "::error::This is another app"; exit 1; }
+          [[ "$version" =~ ^[0-9]{1,4}\.[0-9]{1,4}\.[0-9]{1,4}$ ]] || { echo "::error::Bad version"; exit 1; }
+          if grep -q application-debuggable <<<"$info"; then echo "::error::This is a debug build"; exit 1; fi
+          signer=$("$tools/apksigner" verify --print-certs "$apk")
+          grep -q "$SIGNER" <<<"$signer" || { echo "::error::Signed with another key"; exit 1; }
+          sha=''; old=0
+          if gh api "repos/$GH_REPO/contents/android.json" > now.json 2>/dev/null; then
+            sha=$(jq -r .sha now.json); old=$(jq -r .content now.json | base64 -d | jq -r .buildVersion)
+          fi
+          if [ "$build" -le "$old" ]; then echo "::notice::Build $build is not newer than $old, nothing to do"; exit 0; fi
+          # The app downloads v<version>/QahrAdmin.apk.
+          mv "$apk" QahrAdmin.apk
+          notes=$(gh release view "$TAG" --json body -q .body)
+          gh release view "v$version" >/dev/null 2>&1 || gh release create "v$version" --title "$version" --notes "$notes"
+          if ! gh release view "v$version" --json assets -q '.assets[].name' | grep -qx QahrAdmin.apk; then
+            gh release upload "v$version" QahrAdmin.apk
+          fi
+          rm -rf check && gh release download "v$version" -p QahrAdmin.apk -D check && cmp check/QahrAdmin.apk QahrAdmin.apk
+          jq -n --arg v "$version" --arg b "$build" --arg d "$(date -u +%F)" --arg n "$notes" \
+            --argjson s "$(stat -c %s QahrAdmin.apk)" --arg h "$(sha256sum QahrAdmin.apk | cut -d' ' -f1)" \
+            --arg u "https://github.com/$GH_REPO/releases/download/v$version/QahrAdmin.apk" \
+            '{version:$v,buildVersion:$b,date:$d,localizedDescription:$n,size:$s,sha256:$h,downloadURL:$u}' > android.json
+          jq -n --arg m "android $version" --arg c "$(base64 -w0 android.json)" --arg s "$sha" \
+            '{message:$m,content:$c} + (if $s=="" then {} else {sha:$s} end)' > put.json
+          gh api -X PUT "repos/$GH_REPO/contents/android.json" --input put.json -q .commit.sha
+          echo "::notice::Published $version"
