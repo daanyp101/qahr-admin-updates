@@ -1,9 +1,9 @@
 {
-  "version": "0.8.0",
-  "buildVersion": "9",
+  "version": "0.9.0",
+  "buildVersion": "10",
   "date": "2026-12-26",
-  "localizedDescription": "صلاحيات لكل هاتف: يحدد المالك ما يراه كل موظف وما ينفذه، ويعدّله أو يوقفه في أي وقت من صفحة «صلاحيات الهواتف». رسائل أوضح في شاشة توصيل الهاتف.",
-  "size": 40695815,
-  "sha256": "7885080ed13cf6070c61415e5549ad05a9f9241894a5b1cbb9c782d35866ac27",
-  "downloadURL": "https://github.com/daanyp101/qahr-admin-updates/releases/download/v0.8.0/QahrAdmin.apk"
+  "localizedDescription": "إعطاء مظاهر الدولاب بالصور: ملابس وأسلحة ومطايا وأجنحة وشعر وألقاب وهالات وآثار أقدام وحركات وتأثير قتل، من صفحة اللاعب «المظاهر». تصل دائمة، ولمن هو خارج اللعبة عند دخوله.",
+  "size": 42154170,
+  "sha256": "747f58c79895be58fcf000dbc134c6989cf5d9f0e5ded5e0ddb45c578f0b41bb",
+  "downloadURL": "https://github.com/daanyp101/qahr-admin-updates/releases/download/v0.9.0/QahrAdmin.apk"
 }
