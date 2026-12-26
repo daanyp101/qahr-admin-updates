@@ -9,6 +9,16 @@
       "localizedDescription": "إدارة السيرفر",
       "versions": [
         {
+          "version": "0.6.0",
+          "buildVersion": "7",
+          "date": "2026-12-26",
+          "localizedDescription": "الشفرات بقت اختيارات بالأسماء بدل الأرقام. شكل جديد للقوايم. التشييك على التحديث كل ما التطبيق يتفتح.",
+          "size": 20543729,
+          "sha256": "e8490eea2bf7ca021d1f0386f5de9057721a97f0939177d2dd06a06c900b6ab0",
+          "downloadURL": "https://github.com/daanyp101/qahr-admin-updates/releases/download/v0.6.0/QahrAdmin.ipa",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.5.1",
           "buildVersion": "6",
           "date": "2026-12-25",
