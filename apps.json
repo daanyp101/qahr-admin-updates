@@ -9,6 +9,16 @@
       "localizedDescription": "إدارة السيرفر",
       "versions": [
         {
+          "version": "0.9.0",
+          "buildVersion": "10",
+          "date": "2026-12-26",
+          "localizedDescription": "إعطاء مظاهر الدولاب بالصور من صفحة اللاعب «المظاهر»: عشرة أقسام، تصل دائمة، ولمن هو خارج اللعبة عند دخوله.",
+          "size": 22181524,
+          "sha256": "741fcc4a878f7152d899f09a813464fed2a15a235ee9182b366ff4862af21a7a",
+          "downloadURL": "https://github.com/daanyp101/qahr-admin-updates/releases/download/v0.9.0/QahrAdmin.ipa",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.8.0",
           "buildVersion": "9",
           "date": "2026-12-26",
