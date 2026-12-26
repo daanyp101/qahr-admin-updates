@@ -9,6 +9,16 @@
       "localizedDescription": "إدارة السيرفر",
       "versions": [
         {
+          "version": "0.8.0",
+          "buildVersion": "9",
+          "date": "2026-12-26",
+          "localizedDescription": "صلاحيات لكل هاتف: يحدد المالك ما يراه كل موظف وما ينفذه، ويعدّله أو يوقفه في أي وقت من صفحة «صلاحيات الهواتف». رسائل أوضح في شاشة توصيل الهاتف.",
+          "size": 20782163,
+          "sha256": "8995a665d054343cdabb89429914954084dbdefcdaf37d96419f1cc251817454",
+          "downloadURL": "https://github.com/daanyp101/qahr-admin-updates/releases/download/v0.8.0/QahrAdmin.ipa",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.7.0",
           "buildVersion": "8",
           "date": "2026-12-26",
