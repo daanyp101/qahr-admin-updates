@@ -1,9 +1,9 @@
 {
-  "version": "0.6.0",
-  "buildVersion": "7",
-  "date": "2026-12-25",
-  "localizedDescription": "الشفرات بقت اختيارات بالأسماء بدل الأرقام. شكل جديد للقوايم. التشييك على التحديث كل ما التطبيق يتفتح.",
-  "size": 40101895,
-  "sha256": "c8347c8c9f66b69a83d2eb43e95315cc69307847fd2fa0d58d3269575b0d4a38",
-  "downloadURL": "https://github.com/daanyp101/qahr-admin-updates/releases/download/v0.6.0/QahrAdmin.apk"
+  "version": "0.7.0",
+  "buildVersion": "8",
+  "date": "2026-12-26",
+  "localizedDescription": "التطبيق بالعربية والإنجليزية. صفحات جديدة: الزعماء، والرسالة المتكررة، وبداية الشخصية، وهدايا الشخصيات الجديدة، ومراقبة الاقتصاد. صور العناصر في كل الصفحات. شرح لكل أمر مع البحث في الشرح.",
+  "size": 40503303,
+  "sha256": "d82a696f0bf0ad33340465d7b3bbcbb39eb29d382ed46a083bf1a588feaf23e0",
+  "downloadURL": "https://github.com/daanyp101/qahr-admin-updates/releases/download/v0.7.0/QahrAdmin.apk"
 }
