@@ -1,9 +1,9 @@
 {
-  "version": "0.7.0",
-  "buildVersion": "8",
+  "version": "0.8.0",
+  "buildVersion": "9",
   "date": "2026-12-26",
-  "localizedDescription": "التطبيق بالعربية والإنجليزية. صفحات جديدة: الزعماء، والرسالة المتكررة، وبداية الشخصية، وهدايا الشخصيات الجديدة، ومراقبة الاقتصاد. صور العناصر في كل الصفحات. شرح لكل أمر مع البحث في الشرح.",
-  "size": 40503303,
-  "sha256": "d82a696f0bf0ad33340465d7b3bbcbb39eb29d382ed46a083bf1a588feaf23e0",
-  "downloadURL": "https://github.com/daanyp101/qahr-admin-updates/releases/download/v0.7.0/QahrAdmin.apk"
+  "localizedDescription": "صلاحيات لكل هاتف: يحدد المالك ما يراه كل موظف وما ينفذه، ويعدّله أو يوقفه في أي وقت من صفحة «صلاحيات الهواتف». رسائل أوضح في شاشة توصيل الهاتف.",
+  "size": 40695815,
+  "sha256": "7885080ed13cf6070c61415e5549ad05a9f9241894a5b1cbb9c782d35866ac27",
+  "downloadURL": "https://github.com/daanyp101/qahr-admin-updates/releases/download/v0.8.0/QahrAdmin.apk"
 }
