@@ -9,6 +9,16 @@
       "localizedDescription": "إدارة السيرفر",
       "versions": [
         {
+          "version": "0.7.0",
+          "buildVersion": "8",
+          "date": "2026-12-26",
+          "localizedDescription": "التطبيق بالعربية والإنجليزية. صفحات جديدة: الزعماء، والرسالة المتكررة، وبداية الشخصية، وهدايا الشخصيات الجديدة، ومراقبة الاقتصاد. صور العناصر في كل الصفحات. شرح لكل أمر مع البحث في الشرح.",
+          "size": 20701702,
+          "sha256": "fd28217bb69f8f2a026a06e8fca3a2ccf7509e66c4d7eb5095d2ba19a3c0d3b7",
+          "downloadURL": "https://github.com/daanyp101/qahr-admin-updates/releases/download/v0.7.0/QahrAdmin.ipa",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.6.0",
           "buildVersion": "7",
           "date": "2026-12-26",
