@@ -1,9 +1,9 @@
 {
-  "version": "0.10.0",
-  "buildVersion": "11",
+  "version": "0.11.0",
+  "buildVersion": "12",
   "date": "2026-12-29",
-  "localizedDescription": "حظر جهاز اللاعب بكل الحسابات التي عليه: من صفحة اللاعب «حظر الجهاز»، مؤقت أو دائم، مع إمكانية تغيير المدة ورفع الحظر، والأجهزة المحظورة في أول قائمة الحظر. وتغيير رتبة اللاعب من صفحته.",
-  "size": 42170554,
-  "sha256": "58084a7fdfffebdb87021dd5d5ed46649c8dab3eabe45abb5fa7bf2b665f74f4",
-  "downloadURL": "https://github.com/daanyp101/qahr-admin-updates/releases/download/v0.10.0/QahrAdmin.apk"
+  "localizedDescription": "صفحة الحروب: صورة لكل حرب مع تعديل المواعيد والجوائز. شخصيات NPC بالأسماء والصور. صور الزعماء والوحوش والمهرجانات. المفضلة وآخر ما فتحت في الأدوات.",
+  "size": 46623631,
+  "sha256": "7a8f908d452e48ee5baaf8a8fb488e5d2b877873da6762653f5ae4da913d9d8a",
+  "downloadURL": "https://github.com/daanyp101/qahr-admin-updates/releases/download/v0.11.0/QahrAdmin.apk"
 }
