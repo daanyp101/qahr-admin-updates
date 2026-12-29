@@ -9,6 +9,16 @@
       "localizedDescription": "إدارة السيرفر",
       "versions": [
         {
+          "version": "0.10.0",
+          "buildVersion": "11",
+          "date": "2026-12-29",
+          "localizedDescription": "حظر جهاز اللاعب بكل الحسابات التي عليه: من صفحة اللاعب «حظر الجهاز»، مؤقت أو دائم، مع إمكانية تغيير المدة ورفع الحظر، والأجهزة المحظورة في أول قائمة الحظر. وتغيير رتبة اللاعب من صفحته.",
+          "size": 22192028,
+          "sha256": "827c4238c0baa31ad138ca85d8d3235727b828e33f4bafa9ad94e7b026eab724",
+          "downloadURL": "https://github.com/daanyp101/qahr-admin-updates/releases/download/v0.10.0/QahrAdmin.ipa",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.9.0",
           "buildVersion": "10",
           "date": "2026-12-26",
