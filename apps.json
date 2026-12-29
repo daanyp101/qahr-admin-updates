@@ -9,6 +9,16 @@
       "localizedDescription": "إدارة السيرفر",
       "versions": [
         {
+          "version": "0.11.0",
+          "buildVersion": "12",
+          "date": "2026-12-29",
+          "localizedDescription": "صفحة الحروب: صورة لكل حرب مع تعديل المواعيد والجوائز. شخصيات NPC بالأسماء والصور. صور الزعماء والوحوش والمهرجانات. المفضلة وآخر ما فتحت في الأدوات.",
+          "size": 26443724,
+          "sha256": "5a08a3a3cc063844d1202c5d13f63af90beab94aec165d09f5bba0dd49c43acc",
+          "downloadURL": "https://github.com/daanyp101/qahr-admin-updates/releases/download/v0.11.0/QahrAdmin.ipa",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.10.0",
           "buildVersion": "11",
           "date": "2026-12-29",
