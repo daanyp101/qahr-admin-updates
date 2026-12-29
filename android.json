@@ -1,9 +1,9 @@
 {
-  "version": "0.9.0",
-  "buildVersion": "10",
-  "date": "2026-12-26",
-  "localizedDescription": "إعطاء مظاهر الدولاب بالصور: ملابس وأسلحة ومطايا وأجنحة وشعر وألقاب وهالات وآثار أقدام وحركات وتأثير قتل، من صفحة اللاعب «المظاهر». تصل دائمة، ولمن هو خارج اللعبة عند دخوله.",
-  "size": 42154170,
-  "sha256": "747f58c79895be58fcf000dbc134c6989cf5d9f0e5ded5e0ddb45c578f0b41bb",
-  "downloadURL": "https://github.com/daanyp101/qahr-admin-updates/releases/download/v0.9.0/QahrAdmin.apk"
+  "version": "0.10.0",
+  "buildVersion": "11",
+  "date": "2026-12-29",
+  "localizedDescription": "حظر جهاز اللاعب بكل الحسابات التي عليه: من صفحة اللاعب «حظر الجهاز»، مؤقت أو دائم، مع إمكانية تغيير المدة ورفع الحظر، والأجهزة المحظورة في أول قائمة الحظر. وتغيير رتبة اللاعب من صفحته.",
+  "size": 42170554,
+  "sha256": "58084a7fdfffebdb87021dd5d5ed46649c8dab3eabe45abb5fa7bf2b665f74f4",
+  "downloadURL": "https://github.com/daanyp101/qahr-admin-updates/releases/download/v0.10.0/QahrAdmin.apk"
 }
