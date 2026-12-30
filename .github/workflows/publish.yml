@@ -17,7 +17,7 @@ jobs:
       GH_REPO: ${{ github.repository }}
       TAG: ${{ github.event.release.tag_name }}
       # The key of the installed apps. Android refuses an update that is signed with another one.
-      SIGNER: 497c6aabe73f714c515b8e476d6fad6c78f4be9dba0bb9808163841fdab95d81
+      SIGNER: adf16185e74a889f1efdf94bd100d51c0459121e492332d3097e9c604837b1bd
     steps:
       - shell: bash
         run: |
