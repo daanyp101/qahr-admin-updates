@@ -9,6 +9,16 @@
       "localizedDescription": "إدارة السيرفر",
       "versions": [
         {
+          "version": "0.12.0",
+          "buildVersion": "13",
+          "date": "2026-12-30",
+          "localizedDescription": "شكل جديد، تعديل جوائز كل الحروب ومنها جائزة عشوائية، النقابات، أوامر أكثر للاعب، قفل التطبيق، تنبيهات، رسم بياني للمتصلين، إمكانيات الخادم.",
+          "size": 28337321,
+          "sha256": "0dad57bba87d30a6ac3e2c2da8cb6776d45de88e520cd1e26b9a8a786bfd1a7a",
+          "downloadURL": "https://github.com/daanyp101/qahr-admin-updates/releases/download/v0.12.0/QahrAdmin.ipa",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.11.0",
           "buildVersion": "12",
           "date": "2026-12-29",
