@@ -1,9 +1,9 @@
 {
-  "version": "0.11.0",
-  "buildVersion": "12",
-  "date": "2026-12-29",
-  "localizedDescription": "صفحة الحروب: صورة لكل حرب مع تعديل المواعيد والجوائز. شخصيات NPC بالأسماء والصور. صور الزعماء والوحوش والمهرجانات. المفضلة وآخر ما فتحت في الأدوات.",
-  "size": 46623631,
-  "sha256": "7a8f908d452e48ee5baaf8a8fb488e5d2b877873da6762653f5ae4da913d9d8a",
-  "downloadURL": "https://github.com/daanyp101/qahr-admin-updates/releases/download/v0.11.0/QahrAdmin.apk"
+  "version": "0.12.0",
+  "buildVersion": "13",
+  "date": "2026-12-30",
+  "localizedDescription": "مهم: احذف التطبيق القديم أولًا ثم ثبّت هذه النسخة واربط الهاتف من جديد (مرة واحدة فقط، بسبب مفتاح توقيع جديد). الجديد: شكل جديد، تعديل جوائز كل الحروب ومنها جائزة عشوائية، النقابات، أوامر أكثر للاعب، قفل التطبيق، تنبيهات، رسم بياني للمتصلين، إمكانيات الخادم.",
+  "size": 50482245,
+  "sha256": "5f7be7b7a087187cbb092941fd7789da99c6776298d3b071d8f71b7c927d23c8",
+  "downloadURL": "https://github.com/daanyp101/qahr-admin-updates/releases/download/v0.12.0/QahrAdmin.apk"
 }
