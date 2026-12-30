@@ -9,6 +9,16 @@
       "localizedDescription": "إدارة السيرفر",
       "versions": [
         {
+          "version": "0.12.1",
+          "buildVersion": "14",
+          "date": "2026-12-30",
+          "localizedDescription": "أيقونة جديدة للتطبيق.",
+          "size": 29093949,
+          "sha256": "77efe683980b38f7ef63bdff9e75402d608eb6b34ec462a221b44e7358f1dbdb",
+          "downloadURL": "https://github.com/daanyp101/qahr-admin-updates/releases/download/v0.12.1/QahrAdmin.ipa",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.12.0",
           "buildVersion": "13",
           "date": "2026-12-30",
