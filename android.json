@@ -1,9 +1,9 @@
 {
-  "version": "0.13.0",
-  "buildVersion": "15",
+  "version": "0.14.0",
+  "buildVersion": "16",
   "date": "2026-12-31",
-  "localizedDescription": "سعر وبضاعة المتاجر والمبيعات، متجر الشحن وباقاته، هدايا الشحن والمهرجانات، جوائز الزعماء وزعيم العالم، محتويات الصناديق، إعدادات سقوط العناصر، وتفاصيل العنصر كاملة.",
-  "size": 51682653,
-  "sha256": "46760ed20388b4ce2f9d28e0b7ef1bd9f973cef9116ddc6a1f4c5cd66d6f84d4",
-  "downloadURL": "https://github.com/daanyp101/qahr-admin-updates/releases/download/v0.13.0/QahrAdmin.apk"
+  "localizedDescription": "تحكم كامل في خرائط الأثير، شنط تسقط من الوحوش بنسب تحددها، موعد فتح الخادم وقفل تسجيل الدخول، وتصفير الخادم أو التبرعات بحماية مشددة.",
+  "size": 51776861,
+  "sha256": "68fd479f9bab50450596e1d1a197c3d810bf57e71965b003e967ce508307e170",
+  "downloadURL": "https://github.com/daanyp101/qahr-admin-updates/releases/download/v0.14.0/QahrAdmin.apk"
 }
