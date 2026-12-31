@@ -9,6 +9,16 @@
       "localizedDescription": "إدارة السيرفر",
       "versions": [
         {
+          "version": "0.16.0",
+          "buildVersion": "18",
+          "date": "2026-12-31",
+          "localizedDescription": "قسم التعويضات بشكل جديد: موعد للإرسال وحملات مفتوحة وعناصر مؤقتة ونص بلغة اللاعب. التسجيل بكود على البريد، حد الحسابات لكل جهاز، إعدادات البريد، أكواد التأكيد، CPs مقيّدة للاعب، شرح مع أكواد الشحن، وإظهار الشحن وإخفاؤه.",
+          "size": 29604362,
+          "sha256": "7285247076636424c5b08c9b1810214fd2f5793b1d5c62e5bb2a692f0b92dc7a",
+          "downloadURL": "https://github.com/daanyp101/qahr-admin-updates/releases/download/v0.16.0/QahrAdmin.ipa",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.15.0",
           "buildVersion": "17",
           "date": "2026-12-31",
