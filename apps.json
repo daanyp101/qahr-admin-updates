@@ -9,6 +9,16 @@
       "localizedDescription": "إدارة السيرفر",
       "versions": [
         {
+          "version": "0.14.0",
+          "buildVersion": "16",
+          "date": "2026-12-31",
+          "localizedDescription": "تحكم كامل في خرائط الأثير، شنط تسقط من الوحوش بنسب تحددها، موعد فتح الخادم وقفل تسجيل الدخول، وتصفير الخادم أو التبرعات بحماية مشددة.",
+          "size": 29527178,
+          "sha256": "0b5f469316bdd60cd0450d2cc6617bcb1c220fcb6951fc2eaf0f5c1db89af417",
+          "downloadURL": "https://github.com/daanyp101/qahr-admin-updates/releases/download/v0.14.0/QahrAdmin.ipa",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.13.0",
           "buildVersion": "15",
           "date": "2026-12-31",
