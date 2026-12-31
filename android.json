@@ -1,9 +1,9 @@
 {
-  "version": "0.12.1",
-  "buildVersion": "14",
-  "date": "2026-12-30",
-  "localizedDescription": "أيقونة جديدة للتطبيق. لو عندك 0.11.0 أو أقدم: احذف التطبيق القديم أولًا ثم ثبّت هذه النسخة واربط الهاتف من جديد (مرة واحدة فقط).",
-  "size": 50715997,
-  "sha256": "5feb7d73e9a4d00c46dc9953f082efc77ed37a9e40d36143086190be78ad317a",
-  "downloadURL": "https://github.com/daanyp101/qahr-admin-updates/releases/download/v0.12.1/QahrAdmin.apk"
+  "version": "0.13.0",
+  "buildVersion": "15",
+  "date": "2026-12-31",
+  "localizedDescription": "سعر وبضاعة المتاجر والمبيعات، متجر الشحن وباقاته، هدايا الشحن والمهرجانات، جوائز الزعماء وزعيم العالم، محتويات الصناديق، إعدادات سقوط العناصر، وتفاصيل العنصر كاملة.",
+  "size": 51682653,
+  "sha256": "46760ed20388b4ce2f9d28e0b7ef1bd9f973cef9116ddc6a1f4c5cd66d6f84d4",
+  "downloadURL": "https://github.com/daanyp101/qahr-admin-updates/releases/download/v0.13.0/QahrAdmin.apk"
 }
