@@ -9,6 +9,16 @@
       "localizedDescription": "إدارة السيرفر",
       "versions": [
         {
+          "version": "0.15.0",
+          "buildVersion": "17",
+          "date": "2026-12-31",
+          "localizedDescription": "المتاجر: اختر الدفع بـ CPs عادية أو مقيّدة، وحدد لكل سلعة هل تصل مقيّدة أم لا.",
+          "size": 29535652,
+          "sha256": "a70b7b52576411de50334edd32d03ed1841254de8dd5050b9424098b8992ab56",
+          "downloadURL": "https://github.com/daanyp101/qahr-admin-updates/releases/download/v0.15.0/QahrAdmin.ipa",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.14.0",
           "buildVersion": "16",
           "date": "2026-12-31",
