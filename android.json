@@ -1,9 +1,9 @@
 {
-  "version": "0.14.0",
-  "buildVersion": "16",
+  "version": "0.15.0",
+  "buildVersion": "17",
   "date": "2026-12-31",
-  "localizedDescription": "تحكم كامل في خرائط الأثير، شنط تسقط من الوحوش بنسب تحددها، موعد فتح الخادم وقفل تسجيل الدخول، وتصفير الخادم أو التبرعات بحماية مشددة.",
-  "size": 51776861,
-  "sha256": "68fd479f9bab50450596e1d1a197c3d810bf57e71965b003e967ce508307e170",
-  "downloadURL": "https://github.com/daanyp101/qahr-admin-updates/releases/download/v0.14.0/QahrAdmin.apk"
+  "localizedDescription": "المتاجر: اختر الدفع بـ CPs عادية أو مقيّدة، وحدد لكل سلعة هل تصل مقيّدة أم لا.",
+  "size": 51797341,
+  "sha256": "b172ba80f554ecc52b2dcd656590911293fe2979aa08bf2b0681b30cff06e7b1",
+  "downloadURL": "https://github.com/daanyp101/qahr-admin-updates/releases/download/v0.15.0/QahrAdmin.apk"
 }
