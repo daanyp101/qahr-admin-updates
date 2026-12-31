@@ -1,9 +1,9 @@
 {
-  "version": "0.15.0",
-  "buildVersion": "17",
+  "version": "0.16.0",
+  "buildVersion": "18",
   "date": "2026-12-31",
-  "localizedDescription": "المتاجر: اختر الدفع بـ CPs عادية أو مقيّدة، وحدد لكل سلعة هل تصل مقيّدة أم لا.",
-  "size": 51797341,
-  "sha256": "b172ba80f554ecc52b2dcd656590911293fe2979aa08bf2b0681b30cff06e7b1",
-  "downloadURL": "https://github.com/daanyp101/qahr-admin-updates/releases/download/v0.15.0/QahrAdmin.apk"
+  "localizedDescription": "قسم التعويضات بشكل جديد: موعد للإرسال وحملات مفتوحة وعناصر مؤقتة ونص بلغة اللاعب. التسجيل بكود على البريد، حد الحسابات لكل جهاز، إعدادات البريد، أكواد التأكيد، CPs مقيّدة للاعب، شرح مع أكواد الشحن، وإظهار الشحن وإخفاؤه.",
+  "size": 51993949,
+  "sha256": "501e611a0aef1c174220bfc56193b08375f7206f5e88e223ddd3bdb25b293007",
+  "downloadURL": "https://github.com/daanyp101/qahr-admin-updates/releases/download/v0.16.0/QahrAdmin.apk"
 }
