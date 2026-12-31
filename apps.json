@@ -9,6 +9,16 @@
       "localizedDescription": "إدارة السيرفر",
       "versions": [
         {
+          "version": "0.13.0",
+          "buildVersion": "15",
+          "date": "2026-12-31",
+          "localizedDescription": "سعر وبضاعة المتاجر والمبيعات، متجر الشحن وباقاته، هدايا الشحن والمهرجانات، جوائز الزعماء وزعيم العالم، محتويات الصناديق، إعدادات سقوط العناصر، وتفاصيل العنصر كاملة.",
+          "size": 29485861,
+          "sha256": "46e5d97fcfd8a1a5c0359615bcb29f1bd039bb6ad6803ad397ff2d32456043ad",
+          "downloadURL": "https://github.com/daanyp101/qahr-admin-updates/releases/download/v0.13.0/QahrAdmin.ipa",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.12.1",
           "buildVersion": "14",
           "date": "2026-12-30",
