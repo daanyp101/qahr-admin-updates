@@ -1,0 +1,30 @@
+{
+  "name": "إدارة قهر الملوك",
+  "identifier": "com.qahrking.admin.source",
+  "apps": [
+    {
+      "name": "إدارة قهر الملوك",
+      "bundleIdentifier": "com.qahrking.admin",
+      "developerName": "Qahr",
+      "localizedDescription": "إدارة السيرفر",
+      "versions": [
+        {
+          "version": "0.17.0",
+          "buildVersion": "19",
+          "date": "2027-01-01",
+          "localizedDescription": "قسم جديد في صفحة السيرفر، كتابة أي مبلغ بدون الحدود القديمة، وتحسينات في صفحة اللاعب.",
+          "size": 28985280,
+          "sha256": "e509f1daa8a078abbd2732f5e8f7e2d09a126b8dc56f8353a4f3edd509a80d0a",
+          "downloadURL": "https://github.com/daanyp101/qahr-admin-updates/releases/download/king-v0.17.0/QahrKingsAdmin.ipa",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/daanyp101/qahr-admin-updates/main/icon.png",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}
