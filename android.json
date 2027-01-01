@@ -1,9 +1,9 @@
 {
-  "version": "0.16.0",
-  "buildVersion": "18",
-  "date": "2026-12-31",
-  "localizedDescription": "قسم التعويضات بشكل جديد: موعد للإرسال وحملات مفتوحة وعناصر مؤقتة ونص بلغة اللاعب. التسجيل بكود على البريد، حد الحسابات لكل جهاز، إعدادات البريد، أكواد التأكيد، CPs مقيّدة للاعب، شرح مع أكواد الشحن، وإظهار الشحن وإخفاؤه.",
-  "size": 51993949,
-  "sha256": "501e611a0aef1c174220bfc56193b08375f7206f5e88e223ddd3bdb25b293007",
-  "downloadURL": "https://github.com/daanyp101/qahr-admin-updates/releases/download/v0.16.0/QahrAdmin.apk"
+  "version": "0.17.0",
+  "buildVersion": "19",
+  "date": "2027-01-01",
+  "localizedDescription": "قسم جديد في صفحة السيرفر، كتابة أي مبلغ بدون الحدود القديمة، وتحسينات في صفحة اللاعب.",
+  "size": 52292957,
+  "sha256": "bfd38266fdaddf87ac1ccc219196dd36f8d8424ed2f90b8c38fe590307a9f584",
+  "downloadURL": "https://github.com/daanyp101/qahr-admin-updates/releases/download/v0.17.0/QahrAdmin.apk"
 }
