@@ -9,6 +9,16 @@
       "localizedDescription": "إدارة السيرفر",
       "versions": [
         {
+          "version": "0.17.0",
+          "buildVersion": "19",
+          "date": "2027-01-01",
+          "localizedDescription": "قسم جديد في صفحة السيرفر، كتابة أي مبلغ بدون الحدود القديمة، وتحسينات في صفحة اللاعب.",
+          "size": 29712371,
+          "sha256": "4c1f1d8db0856ce024a97c7784cd74fb00fe418e612da44e89850638856c2e1b",
+          "downloadURL": "https://github.com/daanyp101/qahr-admin-updates/releases/download/v0.17.0/QahrAdmin.ipa",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.16.0",
           "buildVersion": "18",
           "date": "2026-12-31",
