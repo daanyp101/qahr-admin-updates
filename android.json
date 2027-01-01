@@ -1,9 +1,9 @@
 {
-  "version": "0.17.0",
-  "buildVersion": "19",
+  "version": "0.18.0",
+  "buildVersion": "20",
   "date": "2027-01-01",
-  "localizedDescription": "قسم جديد في صفحة السيرفر، كتابة أي مبلغ بدون الحدود القديمة، وتحسينات في صفحة اللاعب.",
-  "size": 52292957,
-  "sha256": "bfd38266fdaddf87ac1ccc219196dd36f8d8424ed2f90b8c38fe590307a9f584",
-  "downloadURL": "https://github.com/daanyp101/qahr-admin-updates/releases/download/v0.17.0/QahrAdmin.apk"
+  "localizedDescription": "إعطاء العنصر جاهز بكل مميزاته، قطع الأثير بالشعلات، والتحكم الكامل في كل ما يقع في خرايط الأثير.",
+  "size": 52563753,
+  "sha256": "52ddf8d29691df157894c5868899ca1ce01125f8bcda525df38eef9e6b4b9345",
+  "downloadURL": "https://github.com/daanyp101/qahr-admin-updates/releases/download/v0.18.0/QahrAdmin.apk"
 }
