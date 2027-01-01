@@ -9,6 +9,16 @@
       "localizedDescription": "إدارة السيرفر",
       "versions": [
         {
+          "version": "0.18.0",
+          "buildVersion": "20",
+          "date": "2027-01-01",
+          "localizedDescription": "إعطاء العنصر جاهز بكل مميزاته، قطع الأثير بالشعلات، والتحكم الكامل في كل ما يقع في خرايط الأثير.",
+          "size": 29120560,
+          "sha256": "98758698f70d77e63718ba2ef692586b2920de155cf90dc36947b019370b0447",
+          "downloadURL": "https://github.com/daanyp101/qahr-admin-updates/releases/download/king-v0.18.0/QahrKingsAdmin.ipa",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.17.0",
           "buildVersion": "19",
           "date": "2027-01-01",
