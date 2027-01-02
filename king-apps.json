@@ -9,6 +9,16 @@
       "localizedDescription": "إدارة السيرفر",
       "versions": [
         {
+          "version": "0.19.0",
+          "buildVersion": "21",
+          "date": "2027-01-02",
+          "localizedDescription": "سجل دخول اللاعب، وتغيير كلمة مرور حسابه، وتغيير فئته، ومفتاح الانتقال الفوري بين المهام.",
+          "size": 29137328,
+          "sha256": "9d9af130c5fe04f2b8fd23b139bc585d2e58078b98b09ac1e49bde7c1b2ab575",
+          "downloadURL": "https://github.com/daanyp101/qahr-admin-updates/releases/download/king-v0.19.0/QahrKingsAdmin.ipa",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.18.0",
           "buildVersion": "20",
           "date": "2027-01-01",
